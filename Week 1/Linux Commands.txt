@@ -1,0 +1,30 @@
+# Navigation
+pwd            # print working directory
+cd /home       # change directory
+ls -la         # list files (long format, hidden)
+mkdir mydir    # make directory
+rmdir mydir    # remove empty directory
+
+# File operations
+cp file1 file2      # copy
+mv file1 file2      # move/rename
+rm file.txt         # remove file
+cat file.txt        # show file content
+more file.txt       # page through file
+less file.txt       # scroll through file
+head -5 file.txt    # first 5 lines
+touch newfile.txt   # create empty file
+nano file.txt       # edit file in nano
+
+# System commands
+sudo apt update     # update packages
+dpkg -l             # list installed packages
+chmod +x script.sh  # make executable
+ps aux              # list processes
+kill 1234           # kill process by PID
+shutdown -h now     # shutdown
+alias ll='ls -la'   # create alias
+
+# Redirects & pipes
+echo "hello" > out.txt   # write to file
+cat file.txt | grep "key" # pipe to grep
