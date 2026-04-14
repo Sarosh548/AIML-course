@@ -8,14 +8,14 @@ print(greet("Ali"))
 def power(base, exp=2):
     return base ** exp
 
-print(power(3))      # 9
-print(power(2, 10))  # 1024
+print(power(3))     
+print(power(2, 10))  
 
 # Lambda
 square = lambda x: x * x
-print(square(5))  # 25
+print(square(5)) 
 
 # *args and **kwargs
 def total(*args):
     return sum(args)
-print(total(1,2,3,4))  # 10
+print(total(1,2,3,4))  
